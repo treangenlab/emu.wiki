@@ -23,7 +23,14 @@ We ran Emu v3.5.5 on what we believe is the same [dataset](https://42basepairs.c
 Our results were consistent with Dr. Shaw's narrative: the main community members were recovered similarly, but Emu produced more low-abundance calls that looked like false positives. One point that we’d like to add is that Emu is able to correctly call *S. enterica* in 2 of the 4 samples while Savont does not. The true concentration of this microbe is expected to be in the 0.01% range, so it’s a challenging case for sure and it’s hard to draw a systematic conclusion from one false negative (but it’s nice to see the old bird’s still got it).
 
 <p align="center">
-<img width="700" height="600"; max-width: 100%; height: auto;" alt="Emu_blog_post_fig1_D6331_OG_emu_all4_reps" src="https://github.com/user-attachments/assets/7dadcd4d-18aa-43aa-9352-a2f1a65479b8" />
+  <a href="https://github.com/user-attachments/assets/7dadcd4d-18aa-43aa-9352-a2f1a65479b8">
+    <img
+      src="https://github.com/user-attachments/assets/7dadcd4d-18aa-43aa-9352-a2f1a65479b8"
+      alt="Emu_blog_post_fig1_D6331_OG_emu_all4_reps"
+      style="max-width: 100%; height: auto;"
+      width="700"
+    />
+  </a>
 </p>
 
 But the larger point about Emu with respect to false positives remains and is worth discussing. The first thing to notice is that one of these FP’s is not like the others… Can you spot it? 
@@ -63,7 +70,14 @@ So this one was quick, and the fix will be to remove that particular sequence fr
 Veteran method developers though will be wondering why Emu was relying on a 50bp alignment match for an amplicon that is supposed to be 1400bp long? Is there no filter after the read-mapping to ensure that the full gene is used? Well…no there has not been, although it hasn’t popped up as an issue before either. Still, a filter on the length of the alignment would be a good QC option for users in general and especially those using other custom databases where this issue might also arise, and it is simple to implement. To address this, we added minimum and maximum alignment length filters (`--min-aln-len` and `--max-aln-len`) and reran the dataset (prior to the *Laceyella* removal). In our quick tests, the *Laceyella sacchari* false positive disappeared after filtering:
 
 <p align="center">
-<img width="700" height="300"; max-width: 100%; height: auto;" alt="gut_ref_w_min_aln_len" src="https://github.com/user-attachments/assets/3a7378d8-9086-4764-b99d-3efde522a91e" />
+  <a href="https://github.com/user-attachments/assets/3a7378d8-9086-4764-b99d-3efde522a91e">
+    <img
+      src="https://github.com/user-attachments/assets/3a7378d8-9086-4764-b99d-3efde522a91e"
+      alt="gut_ref_w_min_aln_len"
+      style="max-width: 100%; height: auto;"
+      width="700"
+    />
+  </a>
 </p>
 
 ### Taking a closer look at *Veillonella parvula* vs *Veillonella rogosae*
@@ -77,9 +91,15 @@ Indeed, there are often cases where distinct species have 16S sequences that are
 To highlight one such example, we collected all of the 16S sequences from the Emu database for both species and created a multiple sequence alignment, shown below.
 
 <p align="center">
-<img width="500" height="600"; max-width: 100%; height: auto;" alt="v_parv_rogos_tree_w_snps" src="https://github.com/user-attachments/assets/b7dc0e16-67df-421c-bbd7-440a2474e541" />
+  <a href="https://github.com/user-attachments/assets/b7dc0e16-67df-421c-bbd7-440a2474e541">
+    <img
+      src="https://github.com/user-attachments/assets/b7dc0e16-67df-421c-bbd7-440a2474e541"
+      alt="v_parv_rogos_tree_w_snps"
+      style="max-width: 100%; height: auto;"
+      width="500"
+    />
+  </a>
 </p>
-
 
 We see anywhere between 10 and 20 SNPs between the *V. rogosae* 16S sequence and the remainder *V. parvula* sequences. The key takeaway is clear: some sequences labeled as *V. parvula* are more similar to the lone *V. rogosae* sequence than to other *V. parvula* sequences. While we are currently looking at modifying Emu to push the classifications up to a genus level classification in these situations. The original *V. rogosae* paper \[[2](https://pmc.ncbi.nlm.nih.gov/articles/PMC2884930/)\] indicated the following regarding the ability of full length 16S sequences to distinguish between these two very closely related species:
 
