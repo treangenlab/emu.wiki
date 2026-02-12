@@ -121,9 +121,9 @@ Then, what's next:
 
 ### References
 
-1. Arif N, Do T, Byun R, et al. Veillonella rogosae sp. nov., an anaerobic, Gram-negative coccus isolated from dental plaque. _Int J Syst Evol Microbiol._ 2008;58(Pt 3):581-584. doi:10.1099/ijs.0.65093-0
+1. Commichaux S, Luan T, Muralidharan HS, Pop M (2024) Database size positively correlates with the loss of species-level taxonomic resolution for the 16S rRNA and other prokaryotic marker genes. _PLoS Comput Biol_ 20(8): e1012343. doi:10.1371/journal.pcbi.1012343
 
-2. Commichaux S, Luan T, Muralidharan HS, Pop M (2024) Database size positively correlates with the loss of species-level taxonomic resolution for the 16S rRNA and other prokaryotic marker genes. _PLoS Comput Biol_ 20(8): e1012343. doi:10.1371/journal.pcbi.1012343
+2. Arif N, Do T, Byun R, et al. Veillonella rogosae sp. nov., an anaerobic, Gram-negative coccus isolated from dental plaque. _Int J Syst Evol Microbiol._ 2008;58(Pt 3):581-584. doi:10.1099/ijs.0.65093-0
 
 3. Esberg, A., Fries, N., Haworth, S. & Johansson, I. Saliva microbiome profiling by full-gene 16S rRNA Oxford Nanopore Technology versus Illumina MiSeq sequencing. *npj Biofilms Microbiomes* 10, 149 (2024).
 
