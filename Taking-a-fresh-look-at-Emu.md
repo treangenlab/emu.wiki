@@ -114,6 +114,8 @@ Through this process, we’ve pushed a series of updates to trim the "tail" of l
 * **Code Fixes:** We’ve implemented `--min-aln-len` and `--max-aln-len` parameters to prevent short, spurious alignments from impacting results.  
 * **Database Cleanup:** We’ve purged the problematic *Laceyella sacchari* reference and are undergoing a broader audit to remove similarly problematic sequences that trigger false positives.
 
+All of which are included in the [Emu 3.6.0](https://github.com/treangenlab/emu/releases/tag/v3.6.0) release.
+
 Then, what's next:
 
 * **Algorithm Re-calibration:** We are now working on a refined statistical model that accounts for lower error rates, ensuring our EM algorithm doesn't produce a long tail of noise when the data quality allows for cleaner species-level calls.  
@@ -121,12 +123,12 @@ Then, what's next:
 
 ### References
 
-1. Commichaux S, Luan T, Muralidharan HS, Pop M (2024) Database size positively correlates with the loss of species-level taxonomic resolution for the 16S rRNA and other prokaryotic marker genes. _PLoS Comput Biol_ 20(8): e1012343. doi:10.1371/journal.pcbi.1012343
+1. Commichaux S, Luan T, Muralidharan HS, Pop M (2024) Database size positively correlates with the loss of species-level taxonomic resolution for the 16S rRNA and other prokaryotic marker genes. _PLoS Comput Biol_ 20(8): e1012343. [doi:10.1371/journal.pcbi.1012343](https://doi.org/10.1371/journal.pcbi.1012343)
 
-2. Arif N, Do T, Byun R, et al. Veillonella rogosae sp. nov., an anaerobic, Gram-negative coccus isolated from dental plaque. _Int J Syst Evol Microbiol._ 2008;58(Pt 3):581-584. doi:10.1099/ijs.0.65093-0
+2. Arif N, Do T, Byun R, et al. Veillonella rogosae sp. nov., an anaerobic, Gram-negative coccus isolated from dental plaque. _Int J Syst Evol Microbiol._ 2008;58(Pt 3):581-584. [doi:10.1099/ijs.0.65093-0](https://doi.org/10.1099/ijs.0.65093-0)
 
-3. Esberg, A., Fries, N., Haworth, S. & Johansson, I. Saliva microbiome profiling by full-gene 16S rRNA Oxford Nanopore Technology versus Illumina MiSeq sequencing. *npj Biofilms Microbiomes* 10, 149 (2024).
+3. Esberg, A., Fries, N., Haworth, S. & Johansson, I. Saliva microbiome profiling by full-gene 16S rRNA Oxford Nanopore Technology versus Illumina MiSeq sequencing. *npj Biofilms Microbiomes* 10, 149 (2024). [doi:10.1038/s41522-024-00634-1](https://www.nature.com/articles/s41522-024-00634-1)
 
-4. Yergaliyev, T., Rios-Galicia, B. & Camarinha-Silva, A. NaMeco \- Nanopore full-length 16S rRNA gene reads clustering and annotation. *BMC Genom.* 27, 62 (2025).
+4. Yergaliyev, T., Rios-Galicia, B. & Camarinha-Silva, A. NaMeco \- Nanopore full-length 16S rRNA gene reads clustering and annotation. *BMC Genom.* 27, 62 (2025). [doi:10.1186/s12864-025-12415-x](https://link.springer.com/article/10.1186/s12864-025-12415-x)
 
-5. Gupta, A., Cooper, V. S. & Zemke, A. C. Evaluation of V3–V4 and FL-16S rRNA amplicon sequencing approach for microbiota community analysis of tracheostomy aspirates. *mSphere* 10, e00388-25 (2025).
+5. Gupta, A., Cooper, V. S. & Zemke, A. C. Evaluation of V3–V4 and FL-16S rRNA amplicon sequencing approach for microbiota community analysis of tracheostomy aspirates. *mSphere* 10, e00388-25 (2025). [doi:10.1128/msphere.00388-25](https://doi.org/10.1128/msphere.00388-25)
