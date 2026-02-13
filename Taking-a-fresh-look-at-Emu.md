@@ -114,7 +114,7 @@ Through this process, we’ve pushed a series of updates to trim the "tail" of l
 * **Code Fixes:** We’ve implemented `--min-aln-len` and `--max-aln-len` parameters to prevent short, spurious alignments from impacting results.  
 * **Database Cleanup:** We’ve purged the problematic *Laceyella sacchari* reference and are undergoing a broader audit to remove similarly problematic sequences that trigger false positives.
 
-All of which are included in the [Emu 3.6.0](https://github.com/treangenlab/emu/releases/tag/v3.6.0) release.
+All of which, are included in the [Emu 3.6.1](https://github.com/treangenlab/emu/releases/tag/v3.6.1) release.
 
 Then, what's next:
 
