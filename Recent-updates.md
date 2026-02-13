@@ -107,19 +107,19 @@ We see anywhere between 10 and 20 SNPs between the *V. rogosae* 16S sequence and
 
 ### Summary
 
-The emergence of the promising new tool Savont served as a timely "check engine light" for Emu. We are very grateful to Dr. Shaw for taking the time to compare Savont to Emu, and inspiring a constructive dialogue that helped inspire us to address several of the aforementioned issues. It’s been a few years since our 2022 release, and although Emu has performed quite well in external validations over the past few years \[[3](https://www.nature.com/articles/s41522-024-00634-1),[4](https://link.springer.com/article/10.1186/s12864-025-12415-x),[5](https://journals.asm.org/doi/10.1128/msphere.00388-25)\], this comparison highlighted exactly where we needed to sharpen the tool for the higher-accuracy R10 (10.4.1 and beyond) era.
+The emergence of the promising new tool Savont served as a timely "check engine light" for Emu. We are very grateful to Dr. Shaw for taking the time to compare Savont to Emu, and inspiring a constructive dialogue that helped us improve Emu. It’s been a few years since our 2022 release, and although Emu has performed well in external validations over the past few years \[[3](https://www.nature.com/articles/s41522-024-00634-1),[4](https://link.springer.com/article/10.1186/s12864-025-12415-x),[5](https://journals.asm.org/doi/10.1128/msphere.00388-25)\], this comparison highlighted exactly where we needed to sharpen the tool for the higher-accuracy R10 (10.4.1 and beyond) era.
 
-Through this process, we’ve pushed a series of updates to trim the "tail" of low-abundance false positives:
+Thanks to the aforementioned analysis, we’ve pushed two important updates to Emu:
 
 * **Code Fixes:** We’ve implemented `--min-aln-len` and `--max-aln-len` parameters to prevent short, spurious alignments from impacting results.  
 * **Database Cleanup:** We’ve purged the problematic *Laceyella sacchari* reference and are undergoing a broader audit to remove similarly problematic sequences that trigger false positives.
 
 All of which, are included in the [Emu 3.6.1](https://github.com/treangenlab/emu/releases/tag/v3.6.1) release.
 
-Then, what's next:
+What's next?
 
-* **Algorithm Re-calibration:** We are now working on a refined statistical model that accounts for lower error rates, ensuring our EM algorithm doesn't produce a long tail of noise when the data quality allows for cleaner species-level calls.  
-* **Database updates**: We are currently focusing on updating the Emu database and plan to release an updated Emu database in the coming weeks
+* **Algorithm Re-calibration:** We are working on a refined statistical model that accounts for lower error rates, ensuring our EM algorithm doesn't produce a long tail of noise when the data quality allows for cleaner species-level calls.  
+* **Database updates**: We are focusing on updating the Emu 16S database and plan to release an updated database by the end of the month.
 
 ### References
 
