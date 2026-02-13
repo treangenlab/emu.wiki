@@ -1,6 +1,6 @@
 ## An Inspired Look into Emu’s “Tail Feathers”
 
-by [Austin G. Marshall](https://github.com/microbemarsh), [Kristen D. Curry](https://github.com/kdcurry), [Eddy Huang](https://github.com/eh58) [Michael G. Nute](https://github.com/MGNute) and [Todd J. Treangen](https://github.com/treangen)
+by [Austin G. Marshall](https://github.com/microbemarsh), [Kristen D. Curry](https://github.com/kdcurry), [Eddy Huang](https://github.com/eh58), [Michael G. Nute](https://github.com/MGNute) and [Todd J. Treangen](https://github.com/treangen)
 
 ### Introduction
 
